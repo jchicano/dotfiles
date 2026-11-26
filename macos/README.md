@@ -108,8 +108,8 @@ Cross-platform remote access / screen sharing (links, not vendored).
 
 ## File converters
 
-- **[Tangerine](https://tangerineformac.com/)** — Zero-click offline file converter for Mac (drag + Shift to convert images, video, audio, documents, archives locally; no uploads). Mac App Store.
-- **[Filee](https://github.com/KnifeLemon/Filee)** — **Recommended open-source alternative to Tangerine.** Free offline converter for 263 formats (images, PDF, Office, HWP, video, audio, e-books, archives) via drag-and-drop; no upload, no Office required. macOS 13+ (preview), Windows, Linux. Site: [filee.sh](https://filee.sh). Download: [releases](https://github.com/KnifeLemon/Filee/releases/latest).
+- **[Tangerine](https://tangerineformac.com/)** — Zero-click offline file converter for Mac (drag + Shift to convert images, video, audio, documents, archives locally; no uploads). **Paid** (Mac App Store); Filee below does the same for free.
+- **[Filee](https://github.com/KnifeLemon/Filee)** — **Free open-source alternative to Tangerine.** Offline converter for 263 formats (images, PDF, Office, HWP, video, audio, e-books, archives) via drag-and-drop; no upload, no Office required. macOS 13+ (preview), Windows, Linux. Site: [filee.sh](https://filee.sh). Download: [releases](https://github.com/KnifeLemon/Filee/releases/latest).
 
 ## PDF tools
 
