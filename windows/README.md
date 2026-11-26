@@ -30,6 +30,7 @@ Notes for Windows machines and cross-platform boot tools. Third-party apps are l
 
 - **[winutil](https://github.com/ChrisTitusTech/winutil)** — Chris Titus Tech’s Windows utility: install programs, debloat with tweaks, troubleshoot, and configure updates. Must run as Administrator. Site: [winutil.christitus.com](https://winutil.christitus.com/). In an admin PowerShell: `irm https://christitus.com/win | iex`.
 - **[Zero Breach Toolkit](https://github.com/interplains/Zero-Breach-Toolkit)** — Free open-source, read-only check for traces of known mercenary spyware (Pegasus, Predator, Graphite, Candiru, and others) on this PC, Android phones, or iPhone backups. No network requests during a scan; a clean result is not a guarantee of safety. Download: [releases](https://github.com/interplains/Zero-Breach-Toolkit/releases/latest) (`zero-breach-toolkit-windows-x64.exe`). Also see macOS notes.
+- **[Twinkle Tray](https://twinkletray.com/)** — Free open-source (MIT) system-tray app to set the brightness of all your monitors, including external ones over DDC/CI, with a Windows 11-style slider, per-monitor normalization, hotkeys, time-of-day schedules and dim-on-idle. Repo: [xanderfrangos/twinkle-tray](https://github.com/xanderfrangos/twinkle-tray). Install: `winget install xanderfrangos.twinkletray`.
 
 ## Image editors
 

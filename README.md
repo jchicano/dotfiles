@@ -7,7 +7,7 @@ See [`macos/`](macos/) for screensaver, browsers, TwinDesk, Beamer, terminals (W
 
 ## Windows
 
-See [`windows/`](windows/) for boot media (Ventoy), cleaners (Mole), utilities (winutil, Zero Breach Toolkit), image editors (PhotoCraft), networking (net-merge), Filee, Stirling PDF, Beamer, and related notes.
+See [`windows/`](windows/) for boot media (Ventoy), cleaners (Mole), utilities (winutil, Zero Breach Toolkit, Twinkle Tray), image editors (PhotoCraft), networking (net-merge), Filee, Stirling PDF, Beamer, and related notes.
 
 ## Self-hosted
 
