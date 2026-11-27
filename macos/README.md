@@ -34,6 +34,7 @@ Notes and prefs for this machine. Third-party apps are linked, not vendored.
 - **[Droppy](https://getdroppy.app/)** — Supercharged Dynamic Island for Mac (works with or without a notch): Live Activities, file tray, clipboard, Now Playing, 41 free Droplets (agents, meetings, cleaner, etc.). Paid one-time license; 3-day free trial. macOS 14+. Site: [getdroppy.app](https://getdroppy.app/). Homebrew: `brew install --cask droppy`.
 - **[Coucou](https://github.com/louis-cfm/coucou)** — Tiny open-source companion in the Mac notch (and Windows/Linux top bar) that watches AI coding agents (Claude Code, Codex, Cursor, Gemini CLI, Antigravity, and more): approve permissions, live diffs, chat, plus Flow dictation and call notetaker. Also on iPhone/Android. Free, MIT. macOS 15+. Site: [louis-cfm.github.io/coucou](https://louis-cfm.github.io/coucou/). Download: [releases](https://github.com/louis-cfm/coucou/releases/latest).
 - **[Alcove](https://tryalcove.com/)** — Dynamic Island for Mac in the notch area (interactive Live Activities–style widgets). macOS 15+. Homebrew: `brew install --cask alcove`.
+- **[Glance](https://www.joinglance.app/)** — Notch app for Mac with a light/glow effect: shows feedback for shortcuts, volume and brightness, a file dropzone, music controls, weather, calendar and reminders, notifications, and a teleprompter. Can also follow AI coding agents (e.g. Claude) from the notch: auto-approve routine steps, flag sensitive ones for manual approval, and reply by voice. Paid: $12 one-time (2 Macs) after a 3-day free trial.
 
 ## Mouse & scrolling
 
