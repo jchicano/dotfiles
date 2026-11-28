@@ -9,6 +9,10 @@ See [`macos/`](macos/) for screensaver, browsers, TwinDesk, Beamer, terminals (W
 
 See [`windows/`](windows/) for boot media (Ventoy), cleaners (Mole), utilities (winutil, Zero Breach Toolkit, Twinkle Tray), image editors (PhotoCraft), networking (net-merge), Filee, Stirling PDF, Beamer, and related notes.
 
+## Android
+
+See [`android/`](android/) for reusing old phones and tablets as a desk dock or dashboard (PhoneBox, FsClock, Glance, kiFOSSk, Webview Kiosk).
+
 ## Self-hosted
 
 See [`self-hosted/`](self-hosted/) for Docker apps (Dockhand).

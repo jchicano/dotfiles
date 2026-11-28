@@ -1,0 +1,13 @@
+# Android
+
+Notes for old Android phones and tablets reused as a desk dock or dashboard. Third-party apps are linked, not vendored.
+
+## Old tablet as dock / dashboard
+
+On very old hardware (for example a Samsung Galaxy Tab 10.1, GT-P7500, Tegra 2, 1 GB RAM, on an Android 7.1 custom ROM), prefer FsClock or a lightweight kiosk browser. Avoid heavy dashboards like Home Assistant, Homarr, or Dashy in the tablet's browser.
+
+- **[PhoneBox](https://ersinkoc.github.io/phonebox/)** — MIT app that turns an old Android phone or tablet (Android 5.0+, minSdk 21) into a desk panel for the computer (system stats, AI coding sessions, media, touch controls). Desktop agent for macOS, Windows, and Linux; USB or Wi-Fi, no cloud. The panel runs in Android System WebView from Chromium 83 and scales widgets fully from 105, so very old devices may struggle if they cannot update WebView. Repo: [ersinkoc/phonebox](https://github.com/ersinkoc/phonebox). Install the agent (macOS/Linux): `curl -fsSL https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.sh | bash`. Windows: `irm https://raw.githubusercontent.com/ersinkoc/phonebox/main/setup.ps1 | iex`. The Android APK is only on [releases](https://github.com/ersinkoc/phonebox/releases/latest) (setup can also install it over USB).
+- **[FsClock](https://github.com/schorschii/FsClock-Android)** — Native fullscreen clock screensaver and widget (analog/digital, calendar events, Android TV). GPL-3.0, minSdk 17 (Android 4.2+ on F-Droid), so it is the safest choice on very old hardware. Install: [F-Droid](https://f-droid.org/packages/systems.sieber.fsclock/).
+- **[Glance](https://github.com/glanceapp/glance)** — Lightweight self-hosted dashboard for feeds and widgets (AGPL-3.0). Host it on a Raspberry Pi (or any server) and show it on the tablet with a kiosk browser such as kiFOSSk or Webview Kiosk. Different product from the [macOS notch app of the same name](https://www.joinglance.app/). Install with Docker Compose or a single binary (Linux, Windows, macOS, including ARM); see the [installation section](https://github.com/glanceapp/glance#installation).
+- **[kiFOSSk](https://kifossk.shinydiscoballs.dev)** — Lightweight MIT kiosk browser for remote dashboards (minSdk 24, Android 7.0+). No Google Play Services. Repo: [ShinyDiscoBallsDev/kiFOSSk](https://github.com/ShinyDiscoBallsDev/kiFOSSk). Install: [F-Droid](https://f-droid.org/packages/com.shinydiscoballsdev.kifossk/).
+- **[Webview Kiosk](https://webviewkiosk.nktnet.uk)** — Open-source kiosk browser for a locked-down fullscreen web page (AGPL-3.0, minSdk 21, Android 5.0+). Repo: [nktnet1/webview-kiosk](https://github.com/nktnet1/webview-kiosk). Install: [F-Droid](https://f-droid.org/packages/uk.nktnet.webviewkiosk/).
