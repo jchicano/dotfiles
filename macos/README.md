@@ -95,6 +95,11 @@ Cross-platform remote access / screen sharing (links, not vendored).
 - **[Yazi](https://yazi-rs.github.io/)** — Blazing-fast terminal file manager written in Rust, based on non-blocking async I/O: image previews, tabs, code highlighting, bulk rename, archive extraction, and a Lua plugin and theme system with its own package manager. Repo: [sxyazi/yazi](https://github.com/sxyazi/yazi). Homebrew: `brew install yazi`.
 - **[superfile](https://superfile.dev/)** — Pretty, modern terminal file manager written in Go (MIT) for Linux, macOS, and Windows, with multiple panels, file previews, themes, and plugins. Repo: [yorukot/superfile](https://github.com/yorukot/superfile). Homebrew: `brew install superfile`.
 
+## Shell utilities
+
+- **[zoxide](https://github.com/ajeetdsouza/zoxide)** — A smarter `cd` command (Rust), inspired by z and autojump: it remembers the directories you visit most, so you can jump to them with a few keystrokes (`z foo`). Works with all major shells. Homebrew: `brew install zoxide`. Then add `eval "$(zoxide init zsh)"` to `~/.zshrc` (after `compinit`).
+- **[fzf](https://junegunn.github.io/fzf/)** — General-purpose command-line fuzzy finder and interactive terminal toolkit (Go): filter any list (files, command history, processes, git commits, and more) by typing partial patterns, with previews and custom menus. Includes key bindings and fuzzy completion for Bash, Zsh, Fish, and Nushell, plus Vim/Neovim integration. Repo: [junegunn/fzf](https://github.com/junegunn/fzf). Homebrew: `brew install fzf`. Then add `source <(fzf --zsh)` to `~/.zshrc` for shell integration.
+
 ## Image editors
 
 - **[PhotoCraft](https://github.com/storytold/photocraft)** — Open-source (MIT/Apache-2.0) native image editor written in Rust: layers, masks, adjustment layers, type, brushes, and real PSD files, plus a CLI and MCP server for agents. macOS, Windows, Linux, FreeBSD, and web. Early alpha — not a Photoshop replacement for daily pro work yet. Site: [getartcraft.com/apps/photocraft](https://getartcraft.com/apps/photocraft). Homebrew: `brew install --cask photocraft`. Also on [releases](https://github.com/storytold/photocraft/releases/latest) (signed/notarized universal DMG).
