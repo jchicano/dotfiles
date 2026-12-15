@@ -92,6 +92,23 @@ Cross-platform remote access / screen sharing (links, not vendored).
 - **[Rex](https://www.superlogical.com/rex)** — Free terminal and multiplexer from the team behind Ghostty, built on libghostty: sessions run on a Rex Server (local or remote) and persist across disconnects, and the Mac, iPhone and iPad apps pick them up over SSH or Tailscale. Scriptable from the `rex` CLI and Lua (`rex run`, `wait`, `capture`, `send`, `events`), with a built-in skill so agents like Claude Code or Codex can drive panes. Native apps for macOS 15+ and iOS 26+; Rex Server for Linux, FreeBSD and Windows (Windows client in alpha, Linux client coming). No account, no telemetry. Homebrew: `brew install --cask rex-app`.
 - **[Muxy](https://muxy.app)** — Lightweight, memory-efficient terminal multiplexer app (Apache 2.0, Rust + GPUI + libghostty): background and remote sessions, split panes, git worktrees, extensions, AI coding agent integrations, a TUI, 41 themes, and iOS/Android companion apps. macOS 14+, Windows 11 and experimental Linux; standalone `muxy` CLI/server for macOS and Linux (`brew install muxy-app/tap/muxy-cli`). Repo: [muxy-app/muxy](https://github.com/muxy-app/muxy). Homebrew: `brew install --cask muxy-app/tap/muxy`.
 
+### Ghostty configuration
+
+Tracked in [`ghostty/`](ghostty/):
+
+- [`ghostty/config.ghostty`](ghostty/config.ghostty) — main config: `FiraCode Nerd Font Mono` at 19 px, Catppuccin Mocha theme, 0.7 background opacity with 20 px blur, transparent titlebar, 10 px window padding, hide mouse while typing, Option as Alt, login zsh shell, and the `space.glsl` shader.
+- [`ghostty/shaders/space.glsl`](ghostty/shaders/space.glsl) — animated parallax starfield shader (3 layers) that blends stars behind the terminal text. Source: [seifscape/macos-dot-files](https://github.com/seifscape/macos-dot-files).
+
+Install on macOS:
+
+```sh
+mkdir -p ~/.config/ghostty/shaders
+ln -sf "$PWD/macos/ghostty/config.ghostty" "$HOME/Library/Application Support/com.mitchellh.ghostty/config.ghostty"
+ln -sf "$PWD/macos/ghostty/shaders/space.glsl" ~/.config/ghostty/shaders/space.glsl
+```
+
+Ghostty reads the main config from `~/Library/Application Support/com.mitchellh.ghostty/config.ghostty`, while `custom-shader` resolves `~/.config/ghostty/shaders/space.glsl`. Reload with `Cmd+Shift+,` (or restart Ghostty).
+
 ## Terminal file managers
 
 - **[Yazi](https://yazi-rs.github.io/)** — Blazing-fast terminal file manager written in Rust, based on non-blocking async I/O: image previews, tabs, code highlighting, bulk rename, archive extraction, and a Lua plugin and theme system with its own package manager. Repo: [sxyazi/yazi](https://github.com/sxyazi/yazi). Homebrew: `brew install yazi`.

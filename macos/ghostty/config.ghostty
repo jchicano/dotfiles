@@ -1,0 +1,13 @@
+font-size = 19
+font-family = FiraCode Nerd Font Mono
+command = /bin/zsh -l
+background-opacity = 0.7
+background-blur-radius = 20
+mouse-hide-while-typing = true
+window-decoration = true
+macos-option-as-alt = true
+theme = Catppuccin Mocha
+macos-titlebar-style = transparent
+custom-shader = ~/.config/ghostty/shaders/space.glsl
+window-padding-x = 10
+window-padding-y = 10
