@@ -15,4 +15,4 @@ See [`android/`](android/) for reusing old phones and tablets as a desk dock or 
 
 ## Self-hosted
 
-See [`self-hosted/`](self-hosted/) for Docker apps (Dockhand).
+See [`self-hosted/`](self-hosted/) for Docker apps (Dockhand, Headscale).

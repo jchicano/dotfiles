@@ -15,3 +15,7 @@ Cross-platform apps I run in Docker (homelab / servers).
   ```
 
   Then open http://localhost:3000. Note: mounting `docker.sock` gives it full control of the host's Docker.
+
+## Networking
+
+- **[Headscale](https://headscale.net/)** — Open source, self-hosted implementation of the Tailscale control server, compatible with the official Tailscale clients. Scoped to a single tailnet, for personal use or small organizations. BSD-3-Clause. Official installs: .deb packages for Debian/Ubuntu (recommended), standalone binaries, or the container image `docker.io/headscale/headscale`. Docs: [headscale.net](https://headscale.net/).
