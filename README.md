@@ -3,11 +3,11 @@
 
 ## macOS
 
-See [`macos/`](macos/) for screensaver, browsers, TwinDesk, Beamer, terminals (Warp, Ghostty, Alacritty, WezTerm, Kitty, cmux, Rex, Muxy, Doriterm), terminal file managers (Yazi, superfile), shell utilities (zoxide, fzf), notch apps (Sapphire, Droppy, Coucou, Alcove, Glance), image editors (PhotoCraft), file converters (Tangerine, Filee), Dock (docktor), utilities (Maccy, Thaw, Ice, Vorssaint, AppCleaner, Mole, Mac Sai, OpenHaystack, Zero Breach Toolkit, …), displays, AirPlay (UxPlay), networking (net-merge), Smart TV (CleanYourTV), remote desktop (TeamViewer, AnyDesk, NoMachine, Parsec, Jump, Screens), OpenCore Legacy Patcher, AlDente, and related notes.
+See [`macos/`](macos/) for screensaver, browsers, TwinDesk, Beamer, LocalSend, terminals (Warp, Ghostty, Alacritty, WezTerm, Kitty, cmux, Rex, Muxy, Doriterm), terminal file managers (Yazi, superfile), shell utilities (zoxide, fzf), notch apps (Sapphire, Droppy, Coucou, Alcove, Glance), image editors (PhotoCraft), file converters (Tangerine, Filee), Dock (docktor), utilities (Maccy, Thaw, Ice, Vorssaint, AppCleaner, Mole, Mac Sai, OpenHaystack, Zero Breach Toolkit, …), displays, AirPlay (UxPlay), networking (net-merge), Smart TV (CleanYourTV), remote desktop (TeamViewer, AnyDesk, NoMachine, Parsec, Jump, Screens), OpenCore Legacy Patcher, AlDente, and related notes.
 
 ## Windows
 
-See [`windows/`](windows/) for boot media (Ventoy), cleaners (Mole), utilities (winutil, Zero Breach Toolkit, Twinkle Tray), image editors (PhotoCraft), networking (net-merge), Filee, Stirling PDF, Beamer, and related notes.
+See [`windows/`](windows/) for boot media (Ventoy), cleaners (Mole), utilities (winutil, Zero Breach Toolkit, Twinkle Tray), image editors (PhotoCraft), networking (net-merge), Filee, Stirling PDF, Beamer, LocalSend, and related notes.
 
 ## Android
 

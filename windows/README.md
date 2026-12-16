@@ -25,6 +25,7 @@ Notes for Windows machines and cross-platform boot tools. Third-party apps are l
 ## Multi-device desk
 
 - **[Beamer](https://github.com/kalkman-code/beamer)** — GPL-3.0 software KVM: share one keyboard, mouse/trackpad, and clipboard between Windows 10/11, macOS, and Linux over your local network. Site: [kalkmancode.co.uk/beamer](https://kalkmancode.co.uk/beamer). Installer on [releases](https://github.com/kalkman-code/beamer/releases/latest). Also see macOS notes.
+- **[LocalSend](https://localsend.org)** — Free, open-source (Apache-2.0) AirDrop alternative: share files and messages with nearby devices (Windows, macOS, Linux, Android, iOS) over your local network, encrypted over HTTPS, with no internet, account, or third-party servers. Repo: [localsend/localsend](https://github.com/localsend/localsend). Install: `winget install LocalSend.LocalSend`. Also see macOS notes.
 
 ## Utilities
 
