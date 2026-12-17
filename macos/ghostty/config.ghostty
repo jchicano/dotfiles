@@ -11,3 +11,4 @@ macos-titlebar-style = transparent
 custom-shader = ~/.config/ghostty/shaders/space.glsl
 window-padding-x = 10
 window-padding-y = 10
+confirm-close-surface = false

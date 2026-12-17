@@ -94,12 +94,13 @@ Cross-platform remote access / screen sharing (links, not vendored).
 - **[Rex](https://www.superlogical.com/rex)** — Free terminal and multiplexer from the team behind Ghostty, built on libghostty: sessions run on a Rex Server (local or remote) and persist across disconnects, and the Mac, iPhone and iPad apps pick them up over SSH or Tailscale. Scriptable from the `rex` CLI and Lua (`rex run`, `wait`, `capture`, `send`, `events`), with a built-in skill so agents like Claude Code or Codex can drive panes. Native apps for macOS 15+ and iOS 26+; Rex Server for Linux, FreeBSD and Windows (Windows client in alpha, Linux client coming). No account, no telemetry. Homebrew: `brew install --cask rex-app`.
 - **[Muxy](https://muxy.app)** — Lightweight, memory-efficient terminal multiplexer app (Apache 2.0, Rust + GPUI + libghostty): background and remote sessions, split panes, git worktrees, extensions, AI coding agent integrations, a TUI, 41 themes, and iOS/Android companion apps. macOS 14+, Windows 11 and experimental Linux; standalone `muxy` CLI/server for macOS and Linux (`brew install muxy-app/tap/muxy-cli`). Repo: [muxy-app/muxy](https://github.com/muxy-app/muxy). Homebrew: `brew install --cask muxy-app/tap/muxy`.
 - **[Doriterm](https://terminal.dori.bot/)** — Terminal by Sisyphus Labs (makers of Dori and OmO) that links every machine you own into one end-to-end encrypted mesh (signed Ed25519 membership records, Noise-sealed sessions, a relay that only sees ciphertext, no SSH or open ports). Shows the shells and coding agents on all your machines in a desktop app (macOS, Windows, Linux), any modern browser and a phone (installable web app); terminals rendered by libghostty (WebAssembly). Other members appear as herdr machines with their spaces, agents and split panes, plus a browser pane an agent can drive, read-only file viewers, and one MCP tool with a Doriterm skill so agents can use it. Pair a phone by QR code, link or 8-character code. AGPL-3.0. Repo: [sisyphuslabs/doriterm](https://github.com/sisyphuslabs/doriterm).
+- **[tmux](https://github.com/tmux/tmux)** — Terminal multiplexer (sessions, windows, panes, status bar). Config tracked below. Homebrew: `brew install tmux`.
 
 ### Ghostty configuration
 
 Tracked in [`ghostty/`](ghostty/):
 
-- [`ghostty/config.ghostty`](ghostty/config.ghostty) — main config: `FiraCode Nerd Font Mono` at 19 px, Catppuccin Mocha theme, 0.7 background opacity with 20 px blur, transparent titlebar, 10 px window padding, hide mouse while typing, Option as Alt, login zsh shell, and the `space.glsl` shader.
+- [`ghostty/config.ghostty`](ghostty/config.ghostty) — main config: `FiraCode Nerd Font Mono` at 19 px, Catppuccin Mocha theme, 0.7 background opacity with 20 px blur, transparent titlebar, 10 px window padding, hide mouse while typing, Option as Alt, login zsh shell, the `space.glsl` shader, and `confirm-close-surface = false` (quitting or closing a tab with a running process, e.g. tmux, no longer asks for confirmation).
 - [`ghostty/shaders/space.glsl`](ghostty/shaders/space.glsl) — animated parallax starfield shader (3 layers) that blends stars behind the terminal text. Source: [seifscape/macos-dot-files](https://github.com/seifscape/macos-dot-files).
 
 Install on macOS:
@@ -111,6 +112,23 @@ ln -sf "$PWD/macos/ghostty/shaders/space.glsl" ~/.config/ghostty/shaders/space.g
 ```
 
 Ghostty reads the main config from `~/Library/Application Support/com.mitchellh.ghostty/config.ghostty`, while `custom-shader` resolves `~/.config/ghostty/shaders/space.glsl`. Reload with `Cmd+Shift+,` (or restart Ghostty).
+
+### tmux configuration
+
+Tracked in [`tmux/`](tmux/):
+
+- [`tmux/tmux.conf`](tmux/tmux.conf) — prefix `C-a`, `h/j/k/l` (and `Alt-h/j/k/l`) for panes, `|` and `-` to split in the current directory, repeatable `H/J/K/L` resize, 100k history, mouse and clipboard integration, zsh shell and `tmux-256color`.
+- **Top status bar** (`status-position top`, refresh every 2 s), Catppuccin Mocha theme: session on the left; on the right, current folder, git branch (`gitmux`), CPU, RAM and time. CPU/RAM come from the `tmux-cpu` plugin.
+
+The config loads plugins from `~/.config/tmux/plugins/`: [catppuccin/tmux](https://github.com/catppuccin/tmux), [tmux-plugins/tmux-cpu](https://github.com/tmux-plugins/tmux-cpu), and `gitmux` on the `PATH` (`brew install gitmux`). `tmux-battery` is installed but not loaded.
+
+Install on macOS:
+
+```sh
+ln -sf "$PWD/macos/tmux/tmux.conf" ~/.config/tmux/tmux.conf
+```
+
+Reload with prefix + `r` (or restart tmux).
 
 ## Terminal file managers
 
