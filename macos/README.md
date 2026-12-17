@@ -150,4 +150,6 @@ Ghostty reads the main config from `~/Library/Application Support/com.mitchellh.
 ## Smart TV
 
 - **[CleanYourTV](https://github.com/Gathin23/cleanyourtv)** — Debloat Android / Google / Fire TV over Wi‑Fi (ADB) and get an Apple TV–style home; no root, reversible. Site: [cleanyour.tv](https://cleanyour.tv).
+- **[SmartTube](https://smarttubeapp.github.io)** — Free, open-source, ad-free media client for Android TV, Google TV, and older Fire TV devices (not LG webOS or Samsung Tizen), with SponsorBlock; no Google Services required. Download the APK only from the official GitHub releases or the official site; copies from app stores, APK sites, or blogs may contain malware or ads. On the TV, the Downloader app can fetch it with code `28544` (stable) or `79015` (beta). Repo: [github.com/yuliskov/SmartTube](https://github.com/yuliskov/SmartTube).
+- **[youtube-webos](https://github.com/webosbrew/youtube-webos)** — YouTube app for LG webOS TVs with ad blocking and SponsorBlock. Uninstall the official YouTube app first. Install it from the webOS Homebrew Channel (listed in the official webOS Brew repository) or with webOS Dev Manager using a pre-built `.ipk` from Releases (Dev Manager works with a Developer Mode–enabled or rooted TV).
 
