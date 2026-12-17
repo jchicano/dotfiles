@@ -45,6 +45,7 @@ Notes and prefs for this machine. Third-party apps are linked, not vendored.
 ## Desk gestures
 
 - **[Holo](https://github.com/JustinGamer191/Holo)** — Tap your desk; your Mac responds. Experimental native utility that turns the area around a MacBook into four assignable tap zones (mic-based, local). Actions: Shortcut, app, URL, shell, screenshot, etc. macOS 14+. Landing: [justingamer191.github.io/Holo](https://justingamer191.github.io/Holo/). Releases: [github.com/JustinGamer191/Holo/releases](https://github.com/JustinGamer191/Holo/releases).
+- **[Brink](https://zerowing.in/brink/)** — Free, open-source (GPL-3.0) menu bar app that turns trackpad edges into controls: slide the right edge for volume, the left for brightness (including external monitors over DDC/CI), and the top for keyboard backlight; use the bottom edge for media (scrub, previous/play/next); double-tap a corner for one of eleven actions. Haptic ticks, quarter-step Fine Control, Magic Mouse support. macOS 13+, Apple silicon and Intel; needs Accessibility access. Repo: [MuhammadaliMS/brink](https://github.com/MuhammadaliMS/brink). Homebrew: `brew install --cask muhammadalims/tap/brink`.
 
 ## Displays
 
