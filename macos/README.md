@@ -100,7 +100,7 @@ Cross-platform remote access / screen sharing (links, not vendored).
 
 Tracked in [`ghostty/`](ghostty/):
 
-- [`ghostty/config.ghostty`](ghostty/config.ghostty) — main config: `FiraCode Nerd Font Mono` at 19 px, Catppuccin Mocha theme, 0.7 background opacity with 20 px blur, transparent titlebar, 10 px window padding, hide mouse while typing, Option as Alt, login zsh shell, the `space.glsl` shader, and `confirm-close-surface = false` (quitting or closing a tab with a running process, e.g. tmux, no longer asks for confirmation).
+- [`ghostty/config.ghostty`](ghostty/config.ghostty) — main config: `FiraCode Nerd Font Mono` at 19 px, Catppuccin Mocha theme, 0.7 background opacity with 20 px blur, transparent titlebar, 10 px window padding, hide mouse while typing, Option as Alt, login zsh shell, and the `space.glsl` shader.
 - [`ghostty/shaders/space.glsl`](ghostty/shaders/space.glsl) — animated parallax starfield shader (3 layers) that blends stars behind the terminal text. Source: [seifscape/macos-dot-files](https://github.com/seifscape/macos-dot-files).
 
 Install on macOS:
