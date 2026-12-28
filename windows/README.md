@@ -26,6 +26,7 @@ Notes for Windows machines and cross-platform boot tools. Third-party apps are l
 
 - **[Beamer](https://github.com/kalkman-code/beamer)** — GPL-3.0 software KVM: share one keyboard, mouse/trackpad, and clipboard between Windows 10/11, macOS, and Linux over your local network. Site: [kalkmancode.co.uk/beamer](https://kalkmancode.co.uk/beamer). Installer on [releases](https://github.com/kalkman-code/beamer/releases/latest). Also see macOS notes.
 - **[LocalSend](https://localsend.org)** — Free, open-source (Apache-2.0) AirDrop alternative: share files and messages with nearby devices (Windows, macOS, Linux, Android, iOS) over your local network, encrypted over HTTPS, with no internet, account, or third-party servers. Repo: [localsend/localsend](https://github.com/localsend/localsend). Install: `winget install LocalSend.LocalSend`. Also see macOS notes.
+- **[scrcpy](https://github.com/Genymobile/scrcpy)** — Free, open-source (Apache-2.0) tool by Genymobile that mirrors Android devices (video and audio) over USB or TCP/IP and lets you control them with the computer's keyboard and mouse. Also records the screen, supports virtual displays and bidirectional copy-paste. macOS, Windows, and Linux; Android 5.0+ with USB debugging enabled (audio forwarding needs Android 11+). No root, no app left on the device, no account, no internet required. Install: `winget install --exact Genymobile.scrcpy` (installs ADB and other dependencies alongside it). Also see macOS notes.
 
 ## Utilities
 
