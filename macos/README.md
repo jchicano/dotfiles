@@ -60,6 +60,7 @@ Notes and prefs for this machine. Third-party apps are linked, not vendored.
 ## Dock
 
 - **[docktor](https://docktorapp.com/)** — Free notarized macOS utility: live Dock window previews on hover, optional Cmd+Tab with thumbnails, plus glass widgets beside the Dock (Music, Calendar, Weather, System Stats, Device Batteries). No account. Site: [docktorapp.com](https://docktorapp.com/).
+- **Faster Dock auto-hide** — Make the automatically hidden Dock appear with no delay and speed up its show/hide animation. Apply: `defaults write com.apple.dock autohide-delay -float 0; defaults write com.apple.dock autohide-time-modifier -float 0.4; killall Dock`. Revert: `defaults delete com.apple.dock autohide-delay; defaults delete com.apple.dock autohide-time-modifier; killall Dock`.
 
 ## Legacy Macs
 
