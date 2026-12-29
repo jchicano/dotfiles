@@ -61,6 +61,8 @@ Notes and prefs for this machine. Third-party apps are linked, not vendored.
 
 - **[docktor](https://docktorapp.com/)** — Free notarized macOS utility: live Dock window previews on hover, optional Cmd+Tab with thumbnails, plus glass widgets beside the Dock (Music, Calendar, Weather, System Stats, Device Batteries). No account. Site: [docktorapp.com](https://docktorapp.com/).
 - **Faster Dock auto-hide** — Make the automatically hidden Dock appear with no delay and speed up its show/hide animation. Apply: `defaults write com.apple.dock autohide-delay -float 0; defaults write com.apple.dock autohide-time-modifier -float 0.4; killall Dock`. Revert: `defaults delete com.apple.dock autohide-delay; defaults delete com.apple.dock autohide-time-modifier; killall Dock`.
+- **[CubbyPad](https://cubbypad.com/)** — Launchpad replacement for macOS 26 Tahoe and later: full-screen app grid with swipeable pages, folders and instant search (also opens apps or settings, does quick calculations). Open it with a trackpad pinch, F4, a hot corner or a shortcut. **Paid:** one-time purchase (Solo $11.99 for 1 Mac, on sale for $7.99 at the time of writing); needs a license key to open. Download from the site.
+- **[ExtraDock](https://extradock.app/)** — Create multiple extra docks on your Mac, on any screen, with widgets; style each dock with its own colors, size, background (solid, transparent or Liquid Glass) and custom icons. By AppitStudio; built for macOS Tahoe and Golden Gate. **Paid:** one-year license €14.99, lifetime €39.99, Forever Edition €99.99 (sale prices at the time of writing). Download from the site.
 
 ## Legacy Macs
 
@@ -69,6 +71,7 @@ Notes and prefs for this machine. Third-party apps are linked, not vendored.
 ## Audio
 
 - **[BetterAudio](https://github.com/rokartur/BetterAudio)** — Master your Mac’s audio (menu bar / system audio control). Free core + optional support license. macOS 14.6+. Site: [betteraudio.pro](https://betteraudio.pro). Homebrew: `brew install --cask betteraudio`.
+- **[FineTune](https://github.com/ronitsingh10/FineTune)** — Free, open-source (GPL-3.0) menu bar app for per-app volume control (boost quiet apps up to 4x), multi-device output, audio routing and a 10-band EQ, with AutoEQ headphone correction; alternative to SoundSource. macOS 15+. Homebrew: `brew install --cask finetune`.
 
 ## Battery
 
@@ -84,6 +87,7 @@ Cross-platform remote access / screen sharing (links, not vendored).
 - **[Parsec](https://parsec.app/)** — Low-latency remote desktop / game streaming. Homebrew: `brew install --cask parsec`.
 - **[Jump Desktop](https://jumpdesktop.com/)** — RDP/VNC client (Mac/iOS). Homebrew: `brew install --cask jump-desktop` (host: `jump-desktop-connect`).
 - **[Screens 5](https://apps.apple.com/es/app/screens-5-vnc-escritorio/id1663047912)** — VNC remote desktop for Mac (Edovia). App Store.
+- **[TailRemote](https://tailremote.com/)** — Open-source (AGPL-3.0) remote desktop with a ~0.5 MB native host for macOS, Windows and Linux (Wayland): install the host on the machine to control, then view it from any browser or scan a QR code, peer-to-peer at up to 120 fps over Tailscale or the LAN (LAN/VPN mode also works with Headscale, NetBird or ZeroTier). No account. Repo: [LewisOrton/tailremote](https://github.com/LewisOrton/tailremote). Download (macOS 14+, Apple silicon): [TailRemote-arm64.dmg](https://github.com/LewisOrton/tailremote/releases/latest/download/TailRemote-arm64.dmg); grant Screen Recording and Accessibility. Also see Windows notes.
 
 ## Terminals
 
@@ -121,6 +125,7 @@ Tracked in [`tmux/`](tmux/):
 
 - [`tmux/tmux.conf`](tmux/tmux.conf) — prefix `C-a`, `h/j/k/l` (and `Alt-h/j/k/l`) for panes, `|` and `-` to split in the current directory, repeatable `H/J/K/L` resize, 100k history, mouse and clipboard integration, zsh shell and `tmux-256color`.
 - **Top status bar** (`status-position top`, refresh every 2 s), Catppuccin Mocha theme: session on the left; on the right, current folder, git branch (`gitmux`), CPU, RAM and time. CPU/RAM come from the `tmux-cpu` plugin.
+- **[iTerm2](https://iterm2.com/)** — Free, open-source (GPL-2.0) replacement for the macOS Terminal by George Nachman: split panes, search, autocomplete, paste history, instant replay, hotkey window, tmux integration, shell integration and Python scripting. macOS 10.14+. Repo: [iterm2/iTerm2](https://github.com/iterm2/iTerm2). Homebrew: `brew install --cask iterm2`.
 
 The config loads plugins from `~/.config/tmux/plugins/`: [catppuccin/tmux](https://github.com/catppuccin/tmux), [tmux-plugins/tmux-cpu](https://github.com/tmux-plugins/tmux-cpu), and `gitmux` on the `PATH` (`brew install gitmux`). `tmux-battery` is installed but not loaded.
 
@@ -141,6 +146,7 @@ Reload with prefix + `r` (or restart tmux).
 
 - **[zoxide](https://github.com/ajeetdsouza/zoxide)** — A smarter `cd` command (Rust), inspired by z and autojump: it remembers the directories you visit most, so you can jump to them with a few keystrokes (`z foo`). Works with all major shells. Homebrew: `brew install zoxide`. Then add `eval "$(zoxide init zsh)"` to `~/.zshrc` (after `compinit`).
 - **[fzf](https://junegunn.github.io/fzf/)** — General-purpose command-line fuzzy finder and interactive terminal toolkit (Go): filter any list (files, command history, processes, git commits, and more) by typing partial patterns, with previews and custom menus. Includes key bindings and fuzzy completion for Bash, Zsh, Fish, and Nushell, plus Vim/Neovim integration. Repo: [junegunn/fzf](https://github.com/junegunn/fzf). Homebrew: `brew install fzf`. Then add `source <(fzf --zsh)` to `~/.zshrc` for shell integration.
+- **[Powerlevel10k](https://github.com/romkatv/powerlevel10k)** — MIT theme for Zsh focused on speed: flexible prompt segments, a configuration wizard (`p10k configure`), and an instant prompt that shows the prompt before the shell finishes loading. **Status:** the README says the project has very limited support, no new features are planned, and most bugs will go unfixed. Homebrew: `brew install powerlevel10k`, then add `source $(brew --prefix)/share/powerlevel10k/powerlevel10k.zsh-theme` to `~/.zshrc`.
 
 ## Image editors
 
@@ -150,6 +156,7 @@ Reload with prefix + `r` (or restart tmux).
 
 - **[Tangerine](https://tangerineformac.com/)** — Zero-click offline file converter for Mac (drag + Shift to convert images, video, audio, documents, archives locally; no uploads). **Paid** (Mac App Store); Filee below does the same for free.
 - **[Filee](https://github.com/KnifeLemon/Filee)** — **Free open-source alternative to Tangerine.** Offline converter for 263 formats (images, PDF, Office, HWP, video, audio, e-books, archives) via drag-and-drop; no upload, no Office required. macOS 13+ (preview), Windows, Linux. Site: [filee.sh](https://filee.sh). Download: [releases](https://github.com/KnifeLemon/Filee/releases/latest).
+- **[flipfile](https://flipfile.satria.cloud/)** — Free, open-source (MIT) offline file converter that lives on the desktop as a single glass circle: drag a file onto it, a ring of formats opens around it, and you drop on the one you want. Converts, compresses, upscales and transcribes photos, PDFs, Office files, video, audio and archives locally, with no uploads or accounts. macOS (Apple silicon and Intel), Windows 10/11 and Linux. Repo: [wcksnrdn/flipfile](https://github.com/wcksnrdn/flipfile). Homebrew: `brew install wcksnrdn/tap/flipfile`. Also see Windows notes.
 
 ## PDF tools
 
@@ -164,6 +171,9 @@ Reload with prefix + `r` (or restart tmux).
 - **[OpenHaystack](https://github.com/seemoo-lab/openhaystack)** — Experimental Mac app (TU Darmstadt / SEEMOO) to build your own Bluetooth tracking tags and locate *your* accessories via Apple’s Find My network (e.g. a micro:bit). macOS 11+. Not affiliated with Apple. Download from [releases](https://github.com/seemoo-lab/openhaystack/releases); the app installs a Mail plugin to fetch your own encrypted location reports — follow the repo’s Installation steps carefully (they temporarily adjust Gatekeeper). Site: [owlink.org](https://owlink.org).
 - **[Zero Breach Toolkit](https://github.com/interplains/Zero-Breach-Toolkit)** — Free open-source, read-only check for traces of known mercenary spyware (Pegasus, Predator, Graphite, Candiru, and others) on this computer, Android phones, or iPhone backups. No network requests during a scan; a clean result is not a guarantee of safety. macOS, Windows, and Linux apps (27 languages). Download: [releases](https://github.com/interplains/Zero-Breach-Toolkit/releases/latest) (`zero-breach-toolkit-macos-apple-silicon.dmg` or `…-macos-intel.dmg`). Also see Windows notes.
 - **[Parabolic](https://nickvision.org/parabolic.html)** — Free, open-source (MIT) desktop frontend for yt-dlp by Nickvision: download video and audio from YouTube and hundreds of other sites as mp4, webm, mp3, opus, flac or wav, with metadata, subtitles and concurrent downloads. Linux (Flatpak), Windows and macOS. Repo: [NickvisionApps/Parabolic](https://github.com/NickvisionApps/Parabolic). Download: [releases](https://github.com/NickvisionApps/Parabolic/releases/latest) (`Parabolic-macOS-arm64.zip` or `Parabolic-macOS-x64.zip`). Also see Windows notes.
+- **[Rectangle](https://rectangleapp.com/)** — Free, open-source (MIT) window manager for macOS based on Spectacle: move and resize windows with keyboard shortcuts or by dragging them to screen edges and corners (snap areas). macOS 14+ (older macOS versions have older releases). Repo: [rxhanson/Rectangle](https://github.com/rxhanson/Rectangle). Homebrew: `brew install --cask rectangle`.
+- **[Swivora](https://swivora.app/)** — Switcher and dashboard that lives at the screen edges: slide to the left edge for every open app, window and browser tab, and to the right edge for your day (AI usage, activity, calendar, music), plus a Library window for workspaces, pinned items and recents, and an ⌥+Tab quick switch. macOS 13+ (Apple silicon and Intel) and Windows 10/11. **Paid:** $12.99 one-time (one Mac + one PC). Download from the site.
+- **[rustyfiles](https://rustyfiles.com/)** — Free, open-source (MIT) file manager written in Rust that never waits on the disk: tabs, dual panes, archives that open like folders, and a preview on Space; a File Explorer and Finder alternative. Windows, plus a macOS 26 beta (Apple silicon and Intel). Repo: [gelenmedya/rustyfiles](https://github.com/gelenmedya/rustyfiles). Download (macOS beta): [rustyfiles-mac.dmg](https://github.com/gelenmedya/rustyfiles/releases/latest/download/rustyfiles-mac.dmg). Also see Windows notes.
 
 ## Networking
 
