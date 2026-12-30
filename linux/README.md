@@ -1,0 +1,11 @@
+# Linux
+
+Notes for Linux machines. Third-party apps are linked, not vendored.
+
+## Desktop
+
+- **[MacShell](https://github.com/0-ss/MacShell)** — MIT macOS Tahoe-style desktop shell for Hyprland, by Rickky, built on Quickshell: menu bar and Dock with real-time Liquid Glass, window previews, Spotlight, clipboard and emoji picker, notifications, Control Center, desktop widgets (weather, calendar, clock, music), screen recording and an Alt+Tab switcher. Includes the separate MacLock lock screen. Requires Hyprland 0.55+ with a Lua config and Quickshell 0.3.0+; replaces your existing bar, dock and notification daemon. Install: `git clone https://github.com/0-ss/MacShell && cd MacShell && bash install.sh` (the installer offers to add missing dependencies and writes autostart and keybinds to the Hyprland config).
+
+## GPU
+
+- **[gpu-unlock](https://github.com/Zagitta/gpu-unlock)** — GPL-2.0-only Linux kernel module that removes NVIDIA's half-speed cap on FP16, BF16 and TF32 tensor operations (with FP32 accumulation) on GeForce cards, for up to 2× tensor throughput in AI workloads. It runs at boot from the initramfs, before the unmodified NVIDIA driver loads; no patched driver or VBIOS flash. Stable on RTX 30 series (including some laptop GPUs), experimental on RTX 20 and RTX 40 series; RTX 50 series is not supported. Little or no gain for LLM token generation, INT8/FP8/INT4 models or gaming. **Warnings:** it is a kernel-level modification that bypasses a limit NVIDIA sets between consumer and professional cards; the author says damage is very unlikely, but the GPU may run slightly hotter under load. Laptops can lose the unlock when the dedicated GPU powers off, and hibernation is not covered. If the firmware on a card never stops, power the machine off before trying again. Get it only from this repo: the author says there is no official website, coin or installer, and warns about third-party Windows installers. Install (Arch, Debian/Ubuntu, Fedora/RHEL; builds the packages and asks for sudo): `git clone https://github.com/Zagitta/gpu-unlock && cd gpu-unlock && make install`. Then append `gpu_unlock.targets=all` to the kernel command line (see the README for each bootloader) and reboot. To disable, remove that parameter.
