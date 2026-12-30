@@ -167,6 +167,10 @@ Reload with prefix + `r` (or restart tmux).
 
 - **[Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF)** — Open-core, self-hostable PDF toolbox (~96k★): edit, merge, split, convert, OCR, sign, compress, redact, and 50+ more operations, processed locally. Desktop app for macOS/Windows/Linux or Docker/web server. Site: [stirling.com](https://stirling.com/). Homebrew: `brew install --cask stirling-pdf`.
 
+## Obsidian & notes
+
+- **[kepano-obsidian](https://github.com/kepano/kepano-obsidian)** — MIT personal Obsidian vault template by Steph Ango (Obsidian CEO): a bottom-up approach to note-taking that organizes Markdown notes with internal links, properties, categories and Obsidian Bases rather than deep folder hierarchies. Includes 53 note templates and sample notes; plain files that work in Obsidian on any platform. Explained in [How I use Obsidian](https://stephango.com/vault). Setup: [download the vault](https://github.com/kepano/kepano-obsidian/archive/refs/heads/main.zip), unzip it and open the folder as a vault in Obsidian.
+
 ## Utilities
 
 - **[AppCleaner](https://freemacsoft.net/appcleaner/)** — Thorough Mac app uninstaller (removes leftovers). Free. Homebrew: `brew install --cask appcleaner`.
