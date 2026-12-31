@@ -19,4 +19,4 @@ See [`android/`](android/) for reusing old phones and tablets as a desk dock or 
 
 ## Self-hosted
 
-See [`self-hosted/`](self-hosted/) for Docker apps (Dockhand, Headscale, Coolify, Uptime Kuma, Dozzle, Beszel) and free static site hosting (Cloudflare Pages).
+See [`self-hosted/`](self-hosted/) for Docker apps (Dockhand, Supabase, Headscale, Coolify, Uptime Kuma, Dozzle, Beszel) and free static site hosting (Cloudflare Pages).

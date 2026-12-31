@@ -24,6 +24,10 @@ Cross-platform apps I run in Docker (homelab / servers).
 
 - **[Coolify](https://coolify.io/)** — Open-source (Apache-2.0), self-hostable platform for deploying apps, databases and 360+ one-click services on your own servers (VPS, bare metal, Raspberry Pi or an old Linux laptop) over SSH; an alternative to Heroku, Netlify and Vercel. Deploys from Git or Docker images with auto-deploy, PR previews, automatic HTTPS, backups and monitoring; REST API, CLI and MCP server. Optional managed Coolify Cloud. Repo: [coollabsio/coolify](https://github.com/coollabsio/coolify). Install on the server: `curl -fsSL https://cdn.coollabs.io/coolify/install.sh | bash`.
 
+## Databases & backends
+
+- **[Supabase](https://supabase.com/)** — Open-source (Apache-2.0) backend platform built on Postgres, an alternative to Firebase: database, authentication, file storage, realtime updates and auto-generated APIs. Hosted free and paid plans are available. When self-hosting with Docker Compose, you must set secure passwords and keys first and handle your own maintenance and backups. Repo: [supabase/supabase](https://github.com/supabase/supabase). Install: follow the [Docker self-hosting guide](https://supabase.com/docs/guides/self-hosting/docker); on Debian/Ubuntu and RHEL-family Linux servers, `curl -fsSL https://supabase.link/setup.sh | sh` starts the setup.
+
 ## Hosting
 
 - **[Cloudflare Pages](https://www.cloudflare.com/products/pages/)** — Free hosting for static sites on Cloudflare's global network: deploy from a Git repo, upload prebuilt assets, or use the command line; includes preview deployments, custom domains and optional Pages Functions. Free plan: requests to static assets are free and unlimited; 500 builds per month (one at a time), 20,000 files per site, 25 MiB per file, 100 custom domains per project and 100 projects per account. Functions requests share the Workers free quota of 100,000 per day. Cloudflare now [recommends Workers](https://developers.cloudflare.com/workers/static-assets/get-started/) for new static sites and full-stack applications. Docs: [Pages limits](https://developers.cloudflare.com/pages/platform/limits/).
