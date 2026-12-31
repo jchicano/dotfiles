@@ -164,6 +164,10 @@ Reload with prefix + `r` (or restart tmux).
 - **[tldr-pages](https://tldr.sh/)** — Community-maintained collection of simplified help pages (CC BY 4.0) for command-line tools, built around practical examples and meant as a complement to man pages. Web client: [tldr.inbrowser.app](https://tldr.inbrowser.app). Repo: [tldr-pages/tldr](https://github.com/tldr-pages/tldr). Homebrew (official Rust client): `brew install tlrc`.
 - **[yt-dlp](https://github.com/yt-dlp/yt-dlp)** — Feature-rich command-line audio and video downloader (The Unlicense) with support for thousands of sites; originally based on youtube-dl. Also used by Parabolic. Homebrew: `brew install yt-dlp`.
 
+## Reference collections
+
+- **[The Book of Secret Knowledge](https://github.com/trimstray/the-book-of-secret-knowledge)** — Free MIT-licensed curated reference by trimstray for system and network administrators, DevOps, pentesters and security researchers: command-line, desktop and web tools, privacy and security resources, tutorials, cheat sheets, shell one-liners, and penetration testing labs and CTFs. No installation needed. Last commit in November 2024 (the repository is not archived), so some links and commands may be outdated; review copied commands before running them, and use security tools only on systems you are authorized to test. Linked third-party tools have their own licenses.
+
 ## Image editors
 
 - **[PhotoCraft](https://github.com/storytold/photocraft)** — Open-source (MIT/Apache-2.0) native image editor written in Rust: layers, masks, adjustment layers, type, brushes, and real PSD files, plus a CLI and MCP server for agents. macOS, Windows, Linux, FreeBSD, and web. Early alpha — not a Photoshop replacement for daily pro work yet. Site: [getartcraft.com/apps/photocraft](https://getartcraft.com/apps/photocraft). Homebrew: `brew install --cask photocraft`. Also on [releases](https://github.com/storytold/photocraft/releases/latest) (signed/notarized universal DMG).
