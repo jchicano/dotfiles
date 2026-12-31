@@ -204,6 +204,10 @@ Reload with prefix + `r` (or restart tmux).
 
 - **[net-merge](https://github.com/net-merge/net-merge)** — Use Wi-Fi, Ethernet, and phone hotspots at the same time (per-connection load balancing; no account, no VPN). macOS, Windows, Linux, and Android. Site: [net-merge.org](https://net-merge.org). Install (macOS/Linux): `curl -fsSL https://raw.githubusercontent.com/net-merge/net-merge/main/install.sh | sh`. Or Homebrew tap: `brew install net-merge/tap/net-merge && sudo "$(brew --prefix)/bin/net-merge" install && net-merge tray`. Also see Windows notes.
 
+## Live TV
+
+- **[iptv-org/iptv](https://github.com/iptv-org/iptv)** — Free, public-domain (Unlicense) collection of publicly available free-to-air IPTV channels from around the world. Open the playlist `https://iptv-org.github.io/iptv/index.m3u` as a network stream in VLC; [playlists by country or category](https://github.com/iptv-org/iptv/blob/master/docs/en/playlists.md) are also available. Works with live-streaming players on macOS, Windows, Linux, mobile devices and TVs. The project does not host video; it only links to streams that are already public, and channel availability varies. Site: [iptv-org.github.io](https://iptv-org.github.io).
+
 ## Smart TV
 
 - **[CleanYourTV](https://github.com/Gathin23/cleanyourtv)** — Debloat Android / Google / Fire TV over Wi‑Fi (ADB) and get an Apple TV–style home; no root, reversible. Site: [cleanyour.tv](https://cleanyour.tv).
