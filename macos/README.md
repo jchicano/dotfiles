@@ -184,6 +184,10 @@ Reload with prefix + `r` (or restart tmux).
 
 - **[Stirling PDF](https://github.com/Stirling-Tools/Stirling-PDF)** — Open-core, self-hostable PDF toolbox (~96k★): edit, merge, split, convert, OCR, sign, compress, redact, and 50+ more operations, processed locally. Desktop app for macOS/Windows/Linux or Docker/web server. Site: [stirling.com](https://stirling.com/). Homebrew: `brew install --cask stirling-pdf`.
 
+## Email
+
+- **[Hyperbox](https://hyperbox.email)** — Free, open-source (GPL-3.0-or-later) native email client written in Rust (Qt, not Electron): one unified inbox for Gmail, Outlook/Microsoft 365, Fastmail, iCloud, Proton and any IMAP or JMAP server, plus Google, Microsoft 365 and CalDAV calendars and booking links. HTML mail is drawn without a browser engine, and mail stays on your computer and works offline. Includes a built-in MCP server so Claude Code, Codex or Cursor can work with your mail, with per-account access and Undo. macOS (Apple silicon and Intel), Linux and Windows (Windows builds are not code-signed yet, so SmartScreen warns once). Repo: [daedlock/hyperbox](https://github.com/daedlock/hyperbox). Homebrew: `brew install --cask daedlock/tap/hyperbox`. Linux/macOS script: `curl -fsSL https://hyperbox.email/install.sh | sh`. Windows: `irm https://hyperbox.email/install.ps1 | iex`.
+
 ## Obsidian & notes
 
 - **[kepano-obsidian](https://github.com/kepano/kepano-obsidian)** — MIT personal Obsidian vault template by Steph Ango (Obsidian CEO): a bottom-up approach to note-taking that organizes Markdown notes with internal links, properties, categories and Obsidian Bases rather than deep folder hierarchies. Includes 53 note templates and sample notes; plain files that work in Obsidian on any platform. Explained in [How I use Obsidian](https://stephango.com/vault). Setup: [download the vault](https://github.com/kepano/kepano-obsidian/archive/refs/heads/main.zip), unzip it and open the folder as a vault in Obsidian.
